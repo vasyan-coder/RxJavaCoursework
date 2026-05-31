@@ -1,0 +1,34 @@
+# Build output
+out/
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*
+
+# Tool-specific local config
+.claude/
+.cursor/
+.windsurf/
+.aider*
